@@ -1,4 +1,7 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> backup-work
 import speech_recognition as sr
 import pyttsx3
 import datetime
@@ -83,7 +86,11 @@ speak("Voice assistant is ready")
 
 while True:
     if not run_command():
+<<<<<<< HEAD
         break
 =======
 
 >>>>>>> d75261d777fd56e725b3812c3065ee87eb3bbcf5
+=======
+        break
+>>>>>>> backup-work
